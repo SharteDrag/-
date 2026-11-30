@@ -24880,10 +24880,10 @@
     "SpDef": 141,
     "Weight": 570.0,
     "Abilities": [
-      "FLASHFIRE"
+      "WATERCOMPACTION"
     ],
     "HiddenAbilities": [
-      "FLAMEBODY"
+      "WATERCOMPACTION"
     ],
     "Name": "メガヒードラン"
   },
@@ -25071,10 +25071,10 @@
     "SpDef": 125,
     "Weight": 24.0,
     "Abilities": [
-      "COMMANDER"
+      "TOKUJO"
     ],
     "HiddenAbilities": [
-      "STORMDRAIN"
+      "TOKUJO"
     ],
     "Name": "メガシャリタツ"
   },
