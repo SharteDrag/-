@@ -2189,7 +2189,7 @@ function updateAbilitiesAndCalculate() {
     if ((ability === "HUSTLE") && tempMove?.Category === "Physical") abilityAtkMult = 1.5;
 
     // どくぼうそう / ねつぼうそう
-    if ((ability === "TOXICBOOST") && tempMove?.Category === "Physical") atkMod = Math.round(atkMod * 6144 / 4096);
+    if ((ability === "TOXICBOOST") && tempMove?.Category === "Physical") atkMod = Math.round(atkMod * 8192 / 4096);
     if ((ability === "FLAREBOOST") && tempMove?.Category === "Special") atkMod = Math.round(atkMod * 6144 / 4096);
 
     // 技のフラグ判定：move -> tempMove
